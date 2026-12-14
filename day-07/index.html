@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="A multimedia gallery showcasing images,
+          audio, videos and embedded YouTube content.">
+
+    <meta name="author" content="Christianah">
+
+    <title>My Multimedia Gallery</title>
+
+    <link rel="icon" type="image/jpeg" href="Image/favicon.jpeg">
+</head>
+
+<body>
+
+    <!-- Page Header -->
+    <header id="top">
+        <h1>My Multimedia Gallery</h1>
+        <p>
+            <em>Exploring images, sounds and videos through HTML.</em>
+        </p>
+    </header>
+
+    <hr>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#top">Home</a> |
+        <a href="#image">Image</a> |
+        <a href="#audio">Audio</a> |
+        <a href="#video">Video</a> |
+        <a href="#youtube">YouTube</a>
+    </nav>
+
+    <hr>
+
+    <!-- Main Content -->
+    <main>
+
+        <section id="about">
+            <h2>About This Webpage</h2>
+
+            <p>
+                Welcome to my multimedia gallery, where I
+                demonstrate the different multimedia elements
+                available in HTML.
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- Multimedia Gallery -->
+        <section id="gallery">
+
+            <h2>Multimedia Gallery</h2>
+
+            <!-- Image Section -->
+            <section id="image">
+
+                <h3>1. Image Gallery</h3>
+
+                <p>Exploring nature through photography.</p>
+
+                <figure>
+                    <a href="Image/forest.jpeg"
+                       target="_blank" rel="noopener">
+
+                        <img src="Image/forest.jpeg"
+                             alt="A beautiful forest landscape"
+                             width="400">
+                    </a>
+
+                    <figcaption>
+                        Figure 1: A beautiful forest landscape.
+                    </figcaption>
+                </figure>
+
+            </section>
+
+            <hr>
+
+            <!-- Audio Section -->
+            <section id="audio">
+
+                <h3>2. Audio Gallery</h3>
+
+                <p>Listen to a sample audio recording.</p>
+
+                <figure>
+                    <audio controls>
+                        <source src="media/horse.ogg"
+                                type="audio/ogg">
+                        Your browser does not support audio.
+                    </audio>
+
+                    <figcaption>
+                        Audio 1: Sample horse sound.
+                    </figcaption>
+                </figure>
+
+            </section>
+
+            <hr>
+
+            <!-- Video Section -->
+            <section id="video">
+
+                <h3>3. Video Gallery</h3>
+
+                <p>Watch a sample HTML video.</p>
+
+                <figure>
+                    <video controls width="400">
+                        <source src="media/mov_bbb.mp4"
+                                type="video/mp4">
+                        Your browser does not support video.
+                    </video>
+
+                    <figcaption>
+                        Video 1: Sample multimedia video.
+                    </figcaption>
+                </figure>
+
+            </section>
+
+            <hr>
+
+            <!-- YouTube Section -->
+            <section id="youtube">
+
+                <h3>4. YouTube Video</h3>
+
+                <p>An example of embedded video content.</p>
+
+                <figure>
+                    <iframe
+                        width="400"
+                        height="250"
+                        src="https://www.youtube.com/embed/R-Jsb-CSeO8?si=GkpP8sTKJhJz7CMb"
+                        title="Embedded YouTube video"
+                        allowfullscreen>
+                    </iframe>
+
+                    <figcaption>
+                        Video 2: Embedded YouTube video.
+                    </figcaption>
+                </figure>
+
+            </section>
+
+        </section>
+
+        <hr>
+
+        <!-- Independent Article -->
+        <article>
+
+            <h2>The Importance of Multimedia</h2>
+
+            <p>
+                Multimedia makes webpages more
+                <strong>informative, engaging and interactive.</strong>
+            </p>
+
+            <p>
+                Images provide visual information, audio
+                allows users to listen to sounds, and videos
+                combine visual and audio content.
+            </p>
+
+        </article>
+
+        <hr>
+
+        <!-- Additional Information -->
+        <aside>
+
+            <h2>Did You Know?</h2>
+
+            <ul>
+                <li>HTML supports several multimedia formats.</li>
+                <li>JPEG and PNG are image formats.</li>
+                <li>OGG and MP3 are audio formats.</li>
+                <li>MP4 is a video format.</li>
+                <li>Alternative text improves accessibility.</li>
+                <li>Iframes can embed external videos.</li>
+            </ul>
+
+        </aside>
+
+    </main>
+
+    <hr>
+
+    <!-- Page Footer -->
+    <footer>
+
+        <p><a href="#top">Back to top</a></p>
+
+        <p>&copy; 2026 Christianah. All rights reserved.</p>
+
+    </footer>
+
+</body>
+
+</html>
+

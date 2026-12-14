@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <header>
+        <h1>Student Registration Portal</h1>
+        <p>Welcome to our registration portal.</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Student Registration Form</h2>
+            <p>Kindly fill in your details below.</p>
+
+            <form action="#" method="post">
+
+                <!-- Our form fields will go here -->
+
+   <fieldset>
+        <legend>Student Personal Details</legend>
+   <p>
+       <label for="fullname">Full name:</label>
+    <input type="text"
+           id="fullname"
+           name="fullname"
+           placeholder="Enter your full name"
+           required>
+           </p>
+   <p>        
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+       </p>
+    <p>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+      </p>
+    <p>
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required>
+      </p>
+    <p>
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>    
+      </p>
+       
+      <fieldset>
+    <legend>Gender</legend>
+
+    <input type="radio" id="male" name="gender" value="male">
+    <label for="male">Male</label>
+
+    <input type="radio" id="female" name="gender" value="female">
+    <label for="female">Female</label>
+
+    <input type="radio" id="other" name="gender" value="other">
+    <label for="other">Other</label>
+</fieldset>
+
+<fieldset>
+
+    <legend>Course details</legend>
+
+    <p>
+        <label for="course">Select a course:</label>
+
+        <select id="course" name="course">
+            <option value="">Choose a course</option>
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="javascript">JavaScript</option>
+        </select>
+    </p>
+
+</fieldset>
+
+<fieldset>
+    <legend>Interests</legend>
+
+    <p>
+        <input type="checkbox" id="web"
+               name="interests" value="web-development">
+        <label for="web">Web Development</label>
+    </p>
+
+    <p>
+        <input type="checkbox" id="design"
+               name="interests" value="graphic-design">
+        <label for="design">Graphic Design</label>
+    </p>
+
+    <p>
+        <input type="checkbox" id="programming"
+               name="interests" value="programming">
+        <label for="programming">Programming</label>
+    </p>
+
+</fieldset>
+
+<p>
+    <label for="message">Message:</label>
+    <br>
+
+    <textarea id="message"
+              name="message"
+              rows="5"
+              cols="40"
+              placeholder="Write your message here..."></textarea>
+</p>
+    </fieldset>
+
+    <p>
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+</p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+   <footer>
+    <p>&copy; 2026 Student Registration Portal.</p>
+</footer>
+</body>
+</html>
