@@ -1,0 +1,105 @@
+/* PAGE BACKGROUND */
+body {
+    font-family: "Open Sans", sans-serif;
+    color: rgb(31, 41, 55);
+    background-color: #f4f7fb;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* ELEMENT SELECTORS */
+
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+h3 {
+    font-size: 1.25rem;
+}
+
+p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.role {
+    color: #0f766e;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.08rem;
+    text-transform: uppercase;
+}
+
+#main-title {
+    text-align: center;
+    letter-spacing: 0.04rem;
+    text-transform: uppercase;
+}
+
+a {
+    color: #0b2a6b;
+}
+
+/* CONTENT SECTIONS */
+
+main section {
+    background-color: white;
+}
+
+.card {
+    background-color: white;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid #cccccc;
+    border-radius: 0.5rem;
+}
+
+/* GROUP SELECTOR */
+
+h1, h2, h3 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    color: #16324f;
+}
+
+
+/* DESCENDANT SELECTOR */
+
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+}
+/* HERO BACKGROUND */
+
+.hero {
+    background-color: #16324f;
+
+    background-image:
+        linear-gradient(
+            rgb(0 0 0 / 75%),
+            rgb(0 0 0 / 75%)
+        ),
+        url("../images/hero.avif");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+.hero h1,
+.hero .role,
+.hero a {
+    color: white;
+}
+
+.hero a {
+    text-decoration: underline;
+}
