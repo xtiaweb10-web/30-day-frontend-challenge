@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+}
+
+.card {
+    width: 320px;
+    max-width: 100%;
+   padding: 1.5rem;
+margin-bottom: 1.5rem;
+    border: 1px solid #c5d0e3;
+    border-radius: 12px;
+    background-color: white;
+}
+.card img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 50%;
+    margin: 0 auto;
+}
+
+.card h2,
+.card p {
+    text-align: center;
+}
+.card-links a {
+    display: block;
+    padding: 8px 10px;
+    margin: 4px;
+    border: 1px solid #c5d0e3;
+    border-radius: 6px;
+    color: #16324f;
+    text-decoration: none;
+}
+.hidden-note {
+    display: none;
+}
