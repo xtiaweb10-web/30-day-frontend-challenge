@@ -1,0 +1,86 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f7fb;
+    color: #222222;
+}
+
+header,
+main {
+    padding: 20px;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    background-color: #0b2a6b;
+    padding: 15px;
+}
+
+.navbar a {
+    display: inline-block;
+    color: white;
+    margin-right: 15px;
+}
+
+.practice-box {
+  position: relative;
+top: 20px;
+left: 30px;
+
+    width: 200px;
+    padding: 20px;
+    background-color: lightyellow;
+    border: 2px solid #222222;
+}
+
+section {
+    min-height: 400px;
+    padding: 24px;
+    margin-top: 24px;
+    background-color: white;
+    border: 1px solid #cccccc;
+}
+
+.card {
+    position: relative;
+    margin-top: 50px;
+    padding: 50px 24px 24px;
+    border: 1px solid #cccccc;
+    background-color: white;
+    position: relative;
+z-index: 1;
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    padding: 4px 10px;
+    background-color: #0b2a6b;
+    color: white;
+    border-radius: 6px;
+}
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 110;
+
+    background-color: #0b2a6b;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+section {
+    scroll-margin-top: 90px;
+}
