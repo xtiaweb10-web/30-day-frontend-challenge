@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Explore XTIAWEB's website services and project examples."
+    >
+
+    <title>XTIAWEB | Website Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+>
+
+<link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@400;600&display=swap"
+    rel="stylesheet"
+>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="top">
+
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a class="brand" href="#top">XTIAWEB</a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home" class="hero">
+            <h1>Thoughtful websites for growing businesses.</h1>
+
+            <p>
+                I create clear, practical websites that help
+                businesses introduce their work online.
+            </p>
+
+            <a class="button" href="#contact">Contact Me</a>
+        </section>
+
+        <section id="services" class="section">
+    <h2>My Services</h2>
+
+    <p class="section-intro">
+        Practical digital support for your business.
+    </p>
+
+    <div class="services">
+
+        <article class="service-card" tabindex="0">
+            <h3>Web Design</h3>
+            <p>
+                Clear, responsive websites that introduce
+                your business and its services.
+            </p>
+        </article>
+
+        <article class="service-card" tabindex="0">
+            <h3>Website Updates</h3>
+            <p>
+                Updates to your website's text, images
+                and layout to keep it useful.
+            </p>
+        </article>
+
+        <article class="service-card" tabindex="0">
+            <h3>Business Automation</h3>
+            <p>
+                Simple workflows that help organise
+                enquiries and reduce repetitive tasks.
+            </p>
+        </article>
+
+    </div>
+</section>
+
+      <section id="gallery" class="section">
+    <h2>My Projects</h2>
+
+    <p class="section-intro">
+        Explore my automation workflows and video showcases.
+    </p>
+
+    <div class="gallery">
+
+        <figure class="gallery-item">
+            <img
+                src="media/1.png"
+                alt="Lead capture workflow connecting a webhook, AI model, spam filter and Airtable"
+                loading="lazy"
+            >
+
+            <figcaption>
+                AI Lead Capture Workflow
+            </figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+            <img
+                src="media/2.png"
+                alt="Email classification workflow connecting Gmail, an AI agent and Google Sheets"
+                loading="lazy"
+            >
+
+            <figcaption>
+                Email Classification Workflow
+            </figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+            <img
+                src="media/3.png"
+                alt="Telegram assistant workflow with voice transcription and AI responses"
+                loading="lazy"
+            >
+
+            <figcaption>
+                Telegram AI Assistant Workflow
+            </figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+            <video
+                class="gallery-video"
+                controls
+                preload="metadata"
+            >
+                <source src="media/xtia1.mp4" type="video/mp4">
+
+                Your browser does not support HTML video.
+            </video>
+
+            <figcaption>
+                XTIA Project Showcase 1
+            </figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+            <video
+                class="gallery-video"
+                controls
+                preload="metadata"
+            >
+                <source src="media/xtia2.mp4" type="video/mp4">
+
+                Your browser does not support HTML video.
+            </video>
+
+            <figcaption>
+                XTIA Project Showcase 2
+            </figcaption>
+        </figure>
+
+    </div>
+</section>
+
+       <section id="contact" class="section">
+    <h2>Let's Discuss Your Project</h2>
+
+    <p class="section-intro">
+        This practice form sends sample entries to a
+        testing service. It does not deliver email.
+    </p>
+
+    <form
+        class="contact-form"
+        action="https://httpbin.org/post"
+        method="post"
+    >
+
+        <div class="form-field">
+            <label for="fullname">Full Name</label>
+
+            <input
+                class="form-control"
+                type="text"
+                id="fullname"
+                name="fullname"
+                placeholder="Enter a sample name"
+                required
+            >
+        </div>
+
+        <div class="form-field">
+            <label for="email">Email Address</label>
+
+            <input
+                class="form-control"
+                type="email"
+                id="email"
+                name="email"
+                placeholder="student@example.com"
+                required
+            >
+        </div>
+
+        <div class="form-field">
+            <label for="service">Service</label>
+
+            <select
+                class="form-control"
+                id="service"
+                name="service"
+                required
+            >
+                <option value="">Choose a service</option>
+                <option value="web-design">Web Design</option>
+                <option value="website-updates">Website Updates</option>
+                <option value="automation">Business Automation</option>
+            </select>
+        </div>
+
+        <div class="form-field">
+            <label for="message">Your Message</label>
+
+            <textarea
+                class="form-control"
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Describe a sample project"
+                required
+            ></textarea>
+        </div>
+
+        <button class="button" type="submit">
+            Submit Test Enquiry
+        </button>
+
+    </form>
+</section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 XTIAWEB.</p>
+    </footer>
+
+</body>
+
+</html>
